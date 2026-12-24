@@ -1,0 +1,10 @@
+# Local notes
+CLAUDE.md
+AGENTS.md
+.claude/
+
+.DS_Store
+__pycache__/
+node_modules/
+.venv/
+out/
