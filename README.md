@@ -31,13 +31,13 @@ The [skill file](skills/cuesheet-to-premiere/SKILL.md) has every field, plus a f
 As an agent skill, with the [skills CLI](https://skills.sh):
 
 ```bash
-npx skills add sagarmohansingh02-cloud/cuesheet-to-premiere
+npx skills add Sagarmohann/cuesheet-to-premiere
 ```
 
 Or clone it and use the script directly:
 
 ```bash
-git clone https://github.com/sagarmohansingh02-cloud/cuesheet-to-premiere
+git clone https://github.com/Sagarmohann/cuesheet-to-premiere
 ```
 
 It needs Python 3.9+, `numpy` (`pip install numpy`) and [ffmpeg](https://ffmpeg.org) on your PATH.
